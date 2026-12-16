@@ -259,8 +259,8 @@ class _CalculatorPageState extends State<CalculatorPage>
   }
 
   static final Uri sourceCodeUrl = Uri.parse(
-    'https://github.com/bilgee80977053-oss/electricity-calculator',
-  );
+  'https://github.com/Erdenetsolmon/electricity-calculator',
+);
 
   Future<void> _openSourceCode() async {
     final launched = await launchUrl(
